@@ -1,0 +1,69 @@
+.title {
+    padding: 30px;
+    text-align: center;
+    font-size: 50px;
+}
+
+.title span {
+    font-size: 40px;
+    color: #17B8A6;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+
+.main img {
+    max-width: 650px;
+}
+
+.main-info {
+    max-width: 500px;
+}
+
+.main-info ul {
+    padding-left: 17px;
+}
+
+.main-info a {
+    font-size: 20px;
+    color: #109485;
+}
+
+.form {
+    max-width: 420px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.form h2 {
+    text-align: center;
+    font-size: 35px;
+}
+
+.form input {
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 23px;
+    border: 2px solid rgb(175, 171, 171);
+    border-radius: 10px;
+}
+
+.form button {
+    background-color: #17B8A6;
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 20px;
+    border: #17B8A6 3px solid;
+    color: azure;
+}
+
+.form button:hover{
+    background-color: azure;
+    color: black;
+    border: 3px solid #17B8A6;
+}
+
